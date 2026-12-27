@@ -833,3 +833,31 @@ return {
   "ಹೌದು": L("yes", ["yes"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "ಮಕ್ಕಳಿದ್ದಾರೆ": { en: "there are children", match: ["children"] },
+  "ಕೆಫೆಗೆ": { en: "to the café", match: ["the café"] },
+  "ಹೋಗು": { en: "go!", match: ["go"] },
+  "ಪ್ಲೀಸ್": { en: "please", match: ["please"] },
+  "ನಮಗೆ": { en: "to us (ನಮಗೆ ಬೇಕು: we need)", match: [] },
+  "ಬ್ರೆಡ್": { en: "bread", match: ["bread"] },
+  "ಕೂಡ": { en: "also, too", match: [] },
+  "ತಗೋಬೇಡ": { en: "don't buy, don't take", match: ["don't buy"] },
+  "ಇಲ್ಲಿಗೆ": { en: "to here", match: ["here"] },
+  "ಮ್ಯೂಸಿಯಂಗೆ": { en: "to the museum", match: ["the museum"] },
+  "ಪುಟ್ಟಾ": { en: "little one, dear", match: ["dear"] },
+  "ಅಂತ": { en: "that (he says that…)", match: [] },
+  "ಹೇಳಿದ್ರು": { en: "(she, he) said (with respect)", match: [] },
+  "ಕುಡಿ": { en: "drink!", match: ["drink"] },
+  "ಮಲಗು": { en: "lie down, sleep!", match: ["sleep"] },
+  "ಹೋಗಬೇಡ": { en: "don't go", match: ["don't go"] },
+  "ಹುಷಾರಾಗು": { en: "get well!", match: ["get well"] },
+  "ರಾಧಾ": { en: "Radha (a name)", match: ["radha"] },
+  "ಹೋದಳು": { en: "(she) went", match: ["went"] },
+  "ಅಂದಳು": { en: "(she) said", match: ["said"] },
+  "ಅವಳಿಗೆ": { en: "to her", match: [] },
+  "ಮನುಷ್ಯ": { en: "a man, a person", match: ["a man"] },
+  "ಪರ್ಸಾ": { en: "a purse? (a wallet?)", match: [] },
+  "ಅಂದ": { en: "(he) said", match: ["said"] },
+});

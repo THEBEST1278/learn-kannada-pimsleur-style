@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 888 recorded so far.
+For a man: these are the forms a man says. 0 of 904 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1078,3 +1078,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4ae360846e` | ಫೋನ್ | fōn | example for ಫ: a phone |  |
 | `da3c018fe5` | ಭ | bha | name of ಭ (letter) |  |
 | `dd6e8cf657` | ಭಾನುವಾರ | bhānuvāra | example for ಭ: Sunday |  |
+
+## Short texts
+
+| File name | Kannada | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `f98e086e16` | ಓಪನ್ ಇದೆ | ōpan ide | Signs in town: Open |  |
+| `49aa2a8ad7` | ಇವತ್ತು ಮುಚ್ಚಿದೆ | ivattu mucchide | Signs in town: Closed today |  |
+| `3dc9c5d11d` | ಹೊರಗೆ ಹೋಗೋ ದಾರಿ | horage hōgō dāri | Signs in town: Exit |  |
+| `50e25e0c11` | ಟಾಯ್ಲೆಟ್ | TāyleT | Signs in town: Toilet |  |
+| `40e6db6142` | ಮೆಡಿಕಲ್ ಶಾಪ್ | meDikal shāp | Signs in town: Pharmacy |  |
+| `83fc39d02e` | ನಮಸ್ಕಾರ! ಸಾರಿ, ಲೇಟ್ ಆಯ್ತು. | namaskāra! sāri, lēT āytu. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `b911541412` | ತುಂಬಾ ಮಳೆ ಬರ್ತಾ ಇದೆ. | tumbā maLe bartā ide. | A friend who's late: It's raining a lot. |  |
+| `8ac3816075` | ನಾನು ಬಸ್ಸಲ್ಲಿ ಇದ್ದೀನಿ. | nānu bassalli iddīni. | A friend who's late: I'm on the bus. |  |
+| `f3834b80eb` | ಹತ್ತು ನಿಮಿಷದಲ್ಲಿ ಕೆಫೆಗೆ ಬರ್ತೀನಿ. | hattu nimishadalli kefege bartīni. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `1a35c1d103` | ನನಗೆ ತುಂಬಾ ಹಸಿವಾಗ್ತಾ ಇದೆ! ಆಮೇಲೆ ಸಿಗೋಣ! | nanage tumbā hasivāgtā ide! āmēle sigōNa! | A friend who's late: I'm very hungry! See you soon! |  |
+| `e76cb2a761` | ಒಂದು ದಿನ ರಾಧಾ ಮಾರ್ಕೆಟ್ಟಿಗೆ ಹೋದಳು. | ondu dina rādhā mārkeTTige hōdaLu. | The lost wallet: One day Radha went to the market. |  |
+| `bb7b6d3217` | ಇದ್ದಕ್ಕಿದ್ದ ಹಾಗೆ "ನನ್ನ ಪರ್ಸ್ ಎಲ್ಲಿ?" ಅಂದಳು. | iddakkidda hāge "nanna pars elli?" andaLu. | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `15814f9446` | ಅವಳಿಗೆ ತುಂಬಾ ಚಿಂತೆ ಆಯ್ತು. | avaLige tumbā chinte āytu. | The lost wallet: She was very worried. |  |
+| `650ba6a040` | ಒಬ್ಬ ಮನುಷ್ಯ "ಇದು ನಿಮ್ಮ ಪರ್ಸಾ?" ಅಂದ. | obba manushya "idu nimma parsā?" anda. | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2a58dcd39c` | "ಹೌದು! ಥ್ಯಾಂಕ್ಸ್!" ಅಂದಳು ರಾಧಾ. | "haudu! thyānks!" andaLu rādhā. | The lost wallet: “Yes! Thank you!” said Radha. |  |
+| `95f99f44b5` | ಕೊನೆಗೆ ಅವಳಿಗೆ ಖುಷಿ ಆಯ್ತು. "ದೇವರ ದಯೆ!" | konege avaLige khushi āytu. "dēvara daye!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 888 recorded so far.
+For a woman: these are the forms a woman says. 0 of 919 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1078,3 +1078,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4ae360846e` | ಫೋನ್ | fōn | example for ಫ: a phone |  |
 | `da3c018fe5` | ಭ | bha | name of ಭ (letter) |  |
 | `dd6e8cf657` | ಭಾನುವಾರ | bhānuvāra | example for ಭ: Sunday |  |
+
+## Short texts
+
+| File name | Kannada | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `f98e086e16` | ಓಪನ್ ಇದೆ | ōpan ide | Signs in town: Open |  |
+| `49aa2a8ad7` | ಇವತ್ತು ಮುಚ್ಚಿದೆ | ivattu mucchide | Signs in town: Closed today |  |
+| `3dc9c5d11d` | ಹೊರಗೆ ಹೋಗೋ ದಾರಿ | horage hōgō dāri | Signs in town: Exit |  |
+| `50e25e0c11` | ಟಾಯ್ಲೆಟ್ | TāyleT | Signs in town: Toilet |  |
+| `40e6db6142` | ಮೆಡಿಕಲ್ ಶಾಪ್ | meDikal shāp | Signs in town: Pharmacy |  |
+| `655f8a112c` | ನಮಸ್ಕಾರ! ನನ್ನ ಹೆಸರು ಆಶಾ. | namaskāra! nanna hesaru āshā. | Asha introduces herself: Hello! My name is Asha. |  |
+| `a35bc3e64e` | ನಾನು ಬೆಂಗಳೂರಲ್ಲಿ ಇದ್ದೀನಿ. | nānu bengaLūralli iddīni. | Asha introduces herself: I live in Bengaluru. |  |
+| `6f9fd4b772` | ನನಗೆ ಮೂವತ್ತು ವರ್ಷ, ನಾನು ಟೀಚರ್. | nanage mūvattu varsha, nānu Tīchar. | Asha introduces herself: I'm thirty, and I'm a teacher. |  |
+| `f99796651d` | ನನಗೆ ಮದುವೆ ಆಗಿದೆ, ಇಬ್ಬರು ಮಕ್ಕಳಿದ್ದಾರೆ. | nanage maduve āgide, ibbaru makkaLiddāre. | Asha introduces herself: I'm married and I have two children. |  |
+| `3865aa1014` | ಮಾರ್ಕೆಟ್ಟಿಗೆ ಹೋಗು, ಪ್ಲೀಸ್. | mārkeTTige hōgu, plīs. | A shopping list: Please go to the market. |  |
+| `945ca721ed` | ನಮಗೆ ಬ್ರೆಡ್, ಹಾಲು, ಮೊಟ್ಟೆ ಬೇಕು. | namage breD, hālu, moTTe bēku. | A shopping list: We need bread, milk and eggs. |  |
+| `a32733c3d5` | ಒಂದು ಕೆಜಿ ಟೊಮೆಟೊ ಕೂಡ ಬೇಕು. | ondu keji TomeTo kūDa bēku. | A shopping list: And a kilo of tomatoes. |  |
+| `69744bb61f` | ಮೀನು ತಗೋಬೇಡ, ತುಂಬಾ ದುಬಾರಿ. | mīnu tagōbēDa, tumbā dubāri. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `5837d8df94` | ಥ್ಯಾಂಕ್ಸ್! ಸಾಯಂಕಾಲ ಸಿಗೋಣ. | thyānks! sāyankāla sigōNa. | A shopping list: Thank you! See you this evening. |  |
+| `001d542835` | ನಮಸ್ಕಾರ! ನಾನು ಈಗ ಮೈಸೂರಲ್ಲಿ ಇದ್ದೀನಿ. | namaskāra! nānu īga maisūralli iddīni. | A message from Mysuru: Hi! I'm in Mysuru now. |  |
+| `800cb6d13a` | ಇಲ್ಲಿಗೆ ಇದೇ ಮೊದಲ ಸಲ ಬಂದಿದ್ದೀನಿ, ತುಂಬಾ ಸುಂದರವಾಗಿದೆ. | illige idē modala sala bandiddīni, tumbā sundaravāgide. | A message from Mysuru: This is my first time here, and it's very beautiful. |  |
+| `67d09e2301` | ನಿನ್ನೆ ಮ್ಯೂಸಿಯಂಗೆ ಹೋದೆ. | ninne myūsiyange hōde. | A message from Mysuru: Yesterday I went to the museum. |  |
+| `48cc53ec56` | ಊಟ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ, ಅಗ್ಗವಾಗಿದೆ. | ūTa tumbā chennāgide, aggavāgide. | A message from Mysuru: The food is very good, and it's cheap. |  |
+| `76b7ed5dc3` | ನಾಳೆ ಮಳೆ ಬರುತ್ತೆ, ಅದಕ್ಕೆ ಹೋಟೆಲಲ್ಲಿ ಇರ್ತೀನಿ. | nāLe maLe barutte, adakke hōTelalli irtīni. | A message from Mysuru: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `df2f6e5042` | ನಿನ್ನನ್ನ ತುಂಬಾ ಮಿಸ್ ಮಾಡ್ತಾ ಇದ್ದೀನಿ! | ninnanna tumbā mis māDtā iddīni! | A message from Mysuru: I miss you! |  |
+| `82ac7c99ae` | ನಮಸ್ಕಾರ ಪುಟ್ಟಾ! ಇವತ್ತು ಹೇಗಿದ್ದೀಯಾ? | namaskāra puTTā! ivattu hēgiddīyā? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b1d7fb73be` | ನಿನಗೆ ಜ್ವರ ಬಂದಿದೆ ಅಂತ ಅಮ್ಮ ಹೇಳಿದ್ರು. | ninage jvara bandide anta amma hēLidru. | A message from Grandma: Your mum says you have a fever. |  |
+| `6e3b9e2f03` | ಟೀ ಕುಡಿ, ಚೆನ್ನಾಗಿ ಮಲಗು. | Tī kuDi, chennāgi malagu. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `9d4158184a` | ನಾಳೆ ಕೆಲಸಕ್ಕೆ ಹೋಗಬೇಡ. | nāLe kelasakke hōgabēDa. | A message from Grandma: Don't go to work tomorrow. |  |
+| `fe7b3ab501` | ಬೇಗ ಹುಷಾರಾಗು! ದೇವರು ಒಳ್ಳೇದು ಮಾಡಲಿ! | bēga hushārāgu! dēvaru oLLēdu māDali! | A message from Grandma: Get well soon. God bless you! |  |
+| `e76cb2a761` | ಒಂದು ದಿನ ರಾಧಾ ಮಾರ್ಕೆಟ್ಟಿಗೆ ಹೋದಳು. | ondu dina rādhā mārkeTTige hōdaLu. | The lost wallet: One day Radha went to the market. |  |
+| `bb7b6d3217` | ಇದ್ದಕ್ಕಿದ್ದ ಹಾಗೆ "ನನ್ನ ಪರ್ಸ್ ಎಲ್ಲಿ?" ಅಂದಳು. | iddakkidda hāge "nanna pars elli?" andaLu. | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `15814f9446` | ಅವಳಿಗೆ ತುಂಬಾ ಚಿಂತೆ ಆಯ್ತು. | avaLige tumbā chinte āytu. | The lost wallet: She was very worried. |  |
+| `650ba6a040` | ಒಬ್ಬ ಮನುಷ್ಯ "ಇದು ನಿಮ್ಮ ಪರ್ಸಾ?" ಅಂದ. | obba manushya "idu nimma parsā?" anda. | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2a58dcd39c` | "ಹೌದು! ಥ್ಯಾಂಕ್ಸ್!" ಅಂದಳು ರಾಧಾ. | "haudu! thyānks!" andaLu rādhā. | The lost wallet: “Yes! Thank you!” said Radha. |  |
+| `95f99f44b5` | ಕೊನೆಗೆ ಅವಳಿಗೆ ಖುಷಿ ಆಯ್ತು. "ದೇವರ ದಯೆ!" | konege avaLige khushi āytu. "dēvara daye!" | The lost wallet: In the end she was happy. “Thank God!” |  |
